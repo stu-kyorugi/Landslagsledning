@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utkast (WIP): Revidering av Tävlingsreglemente Artikel 7 (2027) | STU Kyorugi</title>
+  <meta name="description" content="Arbetsutkast (WIP) – ej redo som beslutsunderlag ännu. Förslag till riktad revidering av STU:s Tävlingsreglemente Kyorugi (Artikel 7 – Landslag) inför 2027 samt utblick mot 2028.">
+  <style>
+    :root {
+      --blue: #0b3d91;
+      --blue-dark: #072963;
+      --blue-soft: #eef4fc;
+      --gold: #f5b800;
+      --gold-soft: #fff9e6;
+      --amber: #92400e;
+      --amber-bg: #fffbeb;
+      --amber-border: #f59e0b;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --green: #166534;
+      --green-bg: #f0fdf4;
+      --red: #991b1b;
+      --red-bg: #fef2f2;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-bar {
+      background: #051c47;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.84rem;
+    }
+
+    .site-bar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .site-brand {
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+
+    .site-links {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .site-links a {
+      color: rgba(255, 255, 255, 0.82);
+      text-decoration: none;
+      padding: 0.28rem 0.7rem;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .site-links a:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+    }
+
+    .site-links a.active {
+      background: var(--gold);
+      color: #1e293b;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      color: #fff;
+      padding: 2.5rem 1.25rem 2.1rem;
+      border-bottom: 4px solid var(--amber-border);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .badge.gold {
+      background: var(--gold);
+      color: #1e293b;
+      border-color: var(--gold);
+    }
+
+    .badge.wip {
+      background: #dc2626;
+      color: #fff;
+      border-color: #fca5a5;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    header.hero h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.65rem, 3.5vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    header.hero p.subtitle {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1rem;
+      max-width: 760px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1.4rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .meta-strip span strong {
+      color: #fff;
+    }
+
+    .wip-banner {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      border-left: 5px solid #d97706;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      color: var(--amber);
+      font-size: 0.95rem;
+      box-shadow: var(--shadow);
+    }
+
+    .wip-banner strong.wip-title {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+      color: #78350f;
+    }
+
+    nav.toc {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    nav.toc .container {
+      display: flex;
+      gap: 0.25rem;
+      overflow-x: auto;
+      padding-top: 0.55rem;
+      padding-bottom: 0.55rem;
+    }
+
+    nav.toc a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    nav.toc a:hover {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    main {
+      padding: 2rem 0 4rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+      scroll-margin-top: 4rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--blue-dark);
+      margin: 0 0 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 8px;
+      background: var(--blue);
+      color: #fff;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      color: var(--blue-dark);
+      font-size: 1.06rem;
+      margin: 1.35rem 0 0.45rem;
+    }
+
+    h3:first-child {
+      margin-top: 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .rule-block {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .rule-block:first-child {
+      padding-top: 0;
+    }
+
+    .rule-block:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-box {
+      background: var(--blue-soft);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 10px 10px 0;
+      padding: 1rem 1.15rem;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .info-box.safeguarding {
+      background: var(--gold-soft);
+      border-left-color: var(--gold);
+    }
+
+    blockquote.proposal-quote {
+      background: #f8fafc;
+      border-left: 4px solid var(--blue);
+      border-radius: 0 8px 8px 0;
+      padding: 0.85rem 1.1rem;
+      margin: 0.6rem 0 1rem;
+      font-style: italic;
+      color: #0f172a;
+    }
+
+    ul.clean, ol.clean {
+      margin: 0.4rem 0 0;
+      padding-left: 1.3rem;
+    }
+
+    ul.clean li, ol.clean li {
+      margin-bottom: 0.45rem;
+    }
+
+    ul.clean ul {
+      margin-top: 0.35rem;
+      padding-left: 1.25rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--blue-dark);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-inline {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      background: var(--amber-bg);
+      color: var(--amber);
+      border: 1px solid var(--amber-border);
+      vertical-align: middle;
+      margin-left: 0.35rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+      background: #fff;
+    }
+
+    @media print {
+      .site-bar, nav.toc { display: none; }
+      header.hero { background: #0b3d91 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { background: #fff; }
+      .card, .table-wrap, .wip-banner { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="site-bar">
+    <div class="container">
+      <a class="site-brand" href="index.html">STU Landslagsledning – Kyorugi 2027</a>
+      <div class="site-links">
+        <a href="Kadett-vm-2027.html">Kadett-VM 2027</a>
+        <a href="Senior-host-2027.html">Senior-VM &amp; Höstens mästerskap 2027</a>
+        <a href="Reglemente-artikel-7-2027.html" class="active">Reglemente Art. 7 (Utkast/WIP)</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge wip">Utkast till förslag / WIP – Ej beslutsunderlag</span>
+        <span class="badge gold">STU Landslagsledning – Kyorugi</span>
+      </div>
+      <h1>Riktad revidering av Tävlingsreglemente Kyorugi (Artikel 7 – Landslag)</h1>
+      <p class="subtitle">Arbetsutkast för Steg 1 av 2: objektiva kompletterande uttagningsvägar till lediga mästerskapsplatser samt registrerad giltig frånvaro inför säsongen 2027, och utblick mot Steg 2 inför 2028.</p>
+      <div class="meta-strip">
+        <span><strong>Status:</strong> Arbetsutkast (WIP – ej färdigt beslutsunderlag)</span>
+        <span><strong>Målgrupp:</strong> Internt arbetsmaterial (LL Kyorugi)</span>
+        <span><strong>Senast uppdaterad:</strong> 2026-12-16</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Innehåll">
+    <div class="container">
+      <a href="#bakgrund">1. Bakgrund &amp; Strategi</a>
+      <a href="#justeringar">2. Minimala justeringar</a>
+      <a href="#punkt-7">3. Ny Punkt 7 (7.1–7.7)</a>
+      <a href="#kompletterande">4. Kompletterande 2027</a>
+      <a href="#steg-2">5. Utblick Steg 2 (2028)</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <div class="wip-banner" role="note" aria-label="Statusmeddelande">
+      <strong class="wip-title">⚠️ Utkast till förslag (Work in Progress / WIP) – Ej redo för beslutsunderlag ännu</strong>
+      Detta dokument är ett pågående arbetsutkast med insamlade idéer och förslag kring revidering av <strong>Artikel 7 (Landslag)</strong>. Innehållet är under bearbetning och <strong>utgör inte ett färdigt beslutsunderlag</strong> för styrelsen eller gällande regelverk ännu.
+    </div>
+
+    <section id="bakgrund">
+      <h2><span class="num">1</span> Bakgrund, syfte och tvåstegsstrategi</h2>
+      <div class="card">
+        <p style="margin-top:0;">Nuvarande <strong>Artikel 7</strong> vilar på två starka principer: att den svenska rankinglistan (Svenska Cupen och SM) utgör den ekonomiskt tillgängliga stommen i svensk taekwondo för lokala talanger, samt att landslaget alltid ska sträva efter att åka med fulla lag till internationella mästerskap.</p>
+        <p>I praktiken skapar dock dagens text inlåsningar som hindrar LL från att skicka kvalificerade atleter även när det finns <strong>lediga mästerskapsplatser</strong>:</p>
+        <ul class="clean">
+          <li>Utövare som missat föregående års cuper (t.ex. på grund av skada) men presterar starkt internationellt under vårsäsongen stängs ute helt.</li>
+          <li>Växande kadetter och juniorer hamnar i kläm när de tvingas byta viktklass under pågående säsong.</li>
+          <li>Regerande Senior 1:or saknar formellt stöd att byta till en ledig, angränsande viktklass – vilket i praktiken kan tvinga en utövare att ligga kvar i en mindre gynnsam viktklass och därmed ge ett svagare svenskt uttag, samtidigt som en annan klass står tom.</li>
+          <li>Inför sena mästerskap på hösten (t.ex. U21-EM) bygger uttagningen på en rankinglista som hunnit bli nästan ett år gammal.</li>
+        </ul>
+
+        <div class="info-box">
+          <strong>Tvåstegsprocess (eftersom aktiva redan tävlar efter dagens regler inför 2027):</strong>
+          <ul class="clean">
+            <li><strong>Steg 1 (Inför 2027):</strong> Grundreglerna i Artikel 7 lämnas intakta. Endast minimala förtydliganden görs i befintlig text, kombinerat med en <strong>ny separat paragraf (Punkt 7)</strong> i slutet som <em>uteslutande</em> gäller lediga mästerskapsplatser och registrerad giltig frånvaro – till 100 % baserad på objektiva, mätbara kriterier.</li>
+            <li><strong>Steg 2 (Inför 2028 års cuper):</strong> En större strukturell översyn genomförs i god tid innan nästa kvalcykel startar (se avsnitt 5).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="justeringar">
+      <h2><span class="num">2</span> Minimala justeringar i befintlig text (Artikel 7)</h2>
+      <div class="card">
+        <p style="margin-top:0;">För att ta bort tvetydigheter och koppla ihop dagens regelverk med den nya paragrafen föreslås två riktade textjusteringar:</p>
+
+        <h3>Tillägg i Artikel 7, punkt 5d (Viktklassbyte för kadetter och juniorer)</h3>
+        <blockquote class="proposal-quote">
+          ”Vid byte av viktklass för kadetter och juniorer till en ledig plats gäller ingen begränsning i riktning (uppåt eller nedåt) eller antal viktklasser, förutsatt att övriga villkor i denna artikel eller i Punkt 7 uppfylls.”
+        </blockquote>
+
+        <h3>Justering i Artikel 7, sista stycket (Dispensregeln)</h3>
+        <blockquote class="proposal-quote">
+          ”Utöver de objektiva kompletterande uttagningsvägar som regleras i Punkt 7 nedan finns inga möjligheter att ge dispens till någon spelare så att de får komma direkt in i ett mästerskap (eller företa viktklassändring inför ett mästerskap annat än vad som anges ovan).”
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="punkt-7">
+      <h2><span class="num">3</span> Ny separat paragraf: Punkt 7 i Artikel 7</h2>
+      <div class="card">
+        <p style="margin-top:0;"><strong>7. Kompletterande uttagningsvägar (Lediga mästerskapsplatser &amp; registrerad frånvaro)</strong><br>
+        I syfte att uppfylla förbundets målsättning om att åka med fulla landslag till alla mästerskap, samt ge aktiva med dokumenterad säsongsform möjlighet att representera Sverige, kan landslagsledningen (LL) tillämpa nedanstående kompletterande uttagningsvägar. Samtliga kriterier i denna paragraf är strikt resultatbaserade och utan personlig värdering.</p>
+
+        <div class="rule-block">
+          <h3>7.1 Grundprincip och skydd för ordinarie uttagna</h3>
+          <ul class="clean">
+            <li>Uttagning enligt Punkt 7 får <strong>endast</strong> ske i viktklasser där det finns en ledig mästerskapsplats efter att ordinarie uttagning enligt punkterna 1–5 har slutförts (inklusive klasser där WT/ETU:s regler tillåter dubbel representation).</li>
+            <li>En utövare som kvalificerar sig via Punkt 7 kan <strong>aldrig</strong> konkurrera ut eller ersätta en utövare som kvalificerat sig via den ordinarie nationella rankinglistan.</li>
+          </ul>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.2 Kvalificering via internationella prestationer (Säsongsform)</h3>
+          <p style="margin:0.25rem 0 0.5rem;">En utövare som inte är rankad 1:a eller 2:a från föregående års svenska rankinglista kan tas ut till en ledig mästerskapsplats om utövaren under innevarande kvalperiod uppfyller <strong>båda</strong> följande krav i aktuell ålders- och viktklass:</p>
+          <ol class="clean">
+            <li><strong>Deltagandekrav:</strong> Deltagit på minst det antal officiella G-klasstävlingar som STU utsett inför det aktuella mästerskapet (normalt 3 tävlingar, eller reducerat antal vid tidiga mästerskap).</li>
+            <li><strong>Prestationskrav (minst ett av följande objektiva resultat på utsedda G1/G2-tävlingar):</strong>
+              <ul>
+                <li>Tagit medalj på en G1- eller G2-tävling med <strong>minst två (2) vunna matcher</strong> i den aktuella tävlingen, <strong>eller</strong></li>
+                <li>Vunnit <strong>minst en (1) match mot en topp 4-seedad motståndare</strong> på en G1- eller G2-tävling, <strong>eller</strong></li>
+                <li>Samlat ihop <strong>minst tre (3) vunna matcher</strong> totalt fördelat över årets utsedda G-klasstävlingar (walkover/bye räknas ej).</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.3 Aktuell säsongsranking vid sena mästerskap (t.ex. U21-EM)</h3>
+          <p style="margin:0;">För mästerskap som avgörs under hösten (efter att innevarande års Svenska Cupen 1 och/eller 2 har genomförts) kan lediga platser i andra hand erbjudas utifrån <strong>innevarande års aktuella svenska rankinglista</strong>, förutsatt att utövaren uppfyller gällande ålders- och deltagandekrav (punkt 7.2.1).</p>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.4 Flexibel viktklasshantering till ledig plats</h3>
+          <ul class="clean">
+            <li><strong>Kadetter och juniorer (tillväxt):</strong> Resultat och vunna matcher enligt punkt 7.2 får tillgodoräknas även om utövaren vuxit och bytt viktklass under innevarande år, förutsatt att utövaren har tävlat minst en (1) gång internationellt i den nya viktklassen inför mästerskapet.</li>
+            <li><strong>Regerande Senior 1:a:</strong> En utövare som är rankad Senior 1:a från föregående års svenska rankinglista och som uppfyllt deltagandekravet (minst 3 utsedda G-tävlingar) får erbjudas en ledig mästerskapsplats i närmast angränsande viktklass (ett steg upp eller ett steg ner), i syfte att möjliggöra utövarens sportsligt starkaste viktklass utan att konkurrera ut någon ordinarie uttagen.</li>
+          </ul>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.5 Registrerad giltig frånvaro vid Svenska Cupen / SM (inträde i gruppen som 3:a) <span class="tag-inline">Nytt tillägg</span></h3>
+          <p style="margin:0.25rem 0 0.5rem;">En utövare som av giltig anledning inte har kunnat delta på en eller flera av årets Svenska Cuper eller SM kan få frånvaron formellt registrerad hos landslagsledningen (LL). Syftet är att skapa en tydlig och objektiv grund för dispens in i landslagsgruppen utan godtyckliga bedömningar.</p>
+          <ul class="clean">
+            <li><strong>Giltiga anledningar:</strong>
+              <ul>
+                <li><strong>Skada eller sjukdom:</strong> Ska kunna styrkas med läkarintyg.</li>
+                <li><strong>Deltagande på närliggande mästerskap:</strong> Om utövaren deltar på eller är uttagen till ett internationellt mästerskap (exempelvis Junior-EM, Kadett-EM/VM, U21-EM eller Senior-EM/VM) som infaller i nära anslutning till en Svenska Cupen eller SM (t.ex. cirka två veckor efter aktuell cup) och avstår för att inte riskera skada eller störa uppladdningen.</li>
+              </ul>
+            </li>
+            <li><strong>Anmälan och registrering:</strong> Frånvaro på grund av närliggande mästerskap anmäls till LL före aktuell cup/SM. Frånvaro på grund av skada eller sjukdom anmäls i anslutning till tävlingen och styrks med läkarintyg.</li>
+            <li><strong>Verkan:</strong> Registrerad giltig frånvaro ger <strong>inga rankingpoäng</strong> på den svenska rankinglistan, men utgör en objektiv grund för att utövaren ska kunna tas in i landslagsgruppen som <strong>rankad 3:a</strong> (med möjlighet att konkurrera om mästerskapsplats enligt gällande regler för 3:or samt kompletterande uttagningsvägar i Punkt 7).</li>
+          </ul>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.6 Objektiv rangordning vid konkurrens om samma lediga plats</h3>
+          <p style="margin:0.25rem 0 0.5rem;">Om fler utövare uppfyller kraven i Punkt 7 än det finns lediga platser i en viktklass, avgörs uttagningen strikt i följande ordning:</p>
+          <ol class="clean">
+            <li>Högst antal medaljer (med minst 2 vunna matcher) på utsedda G2-tävlingar, därefter G1-tävlingar, under innevarande år.</li>
+            <li>Högst antal totalt vunna matcher på utsedda G-klasstävlingar under innevarande år (walkover/bye räknas ej).</li>
+            <li>Högst placering på innevarande års svenska rankinglista (om cuper har genomförts).</li>
+          </ol>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.7 Ansökan, finansiering och villkor</h3>
+          <ul class="clean">
+            <li><strong>Aktiv ansökan:</strong> Utövare/hemmatränare som önskar prövas enligt Punkt 7 ansvarar för att skicka in en skriftlig intresseanmälan samt verifierade officiella matchstegar (via SimplyCompete/arrangör) till LL senast på av LL angiven deadline.</li>
+            <li><strong>Finansiering:</strong> Deltagande via Punkt 7 sker till <strong>100 % egenfinansiering</strong>, om inte STU:s styrelse beslutar annat utifrån befintlig budget.</li>
+            <li><strong>Villkor:</strong> Samtliga ordinarie krav i Artikel 7 och WT/ETU:s regelverk rörande åldersgränser, giltig WT Global Athlete Licence (GAL), uppförandekod samt att coaching under mästerskapet uteslutande sker av coacher utsedda av LL gäller fullt ut.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="kompletterande">
+      <h2><span class="num">4</span> Kompletterande principer inför 2027 (Safeguarding &amp; tävlingskval)</h2>
+      <div class="card">
+        <p style="margin-top:0;">I anslutning till 2027 års mästerskap (bl.a. Kadett-VM i april) föreslås att följande förtydliganden tillämpas konsekvent:</p>
+        <ul class="clean">
+          <li><strong>Inga frimedaljer:</strong> Minst <strong>en (1) vunnen match</strong> krävs för att en medalj ska räknas i kvalsammanhang (lottning direkt till semifinal/final med förlust i första matchen räknas ej).</li>
+          <li><strong>Tydlig cutoff:</strong> Normalt minst <strong>2 månader</strong> före mästerskap (med möjlighet till 6 veckor vid tidiga vårmästerskap som Kadett-VM).</li>
+        </ul>
+        <div class="info-box safeguarding">
+          <strong>Safeguarding / Trygg Idrott (Kadett 12–14 år):</strong> Utifrån <em>STU:s Trygg/Safe Taekwondo</em>, <em>WT Safeguarding Policy</em> och <em>RF:s riktlinjer för barn- och ungdomsidrott</em> krävs internationell tävlingserfarenhet (minst <strong>2 genomförda kvaltävlingar</strong>) även för svenska ranking-ettor innan uttagning till ett VM.
+        </div>
+      </div>
+    </section>
+
+    <section id="steg-2">
+      <h2><span class="num">5</span> Utblick: Steg 2 (Parkerat inför 2028 års cuper)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 30%;">Förändringsområde</th>
+              <th>Beskrivning och syfte</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Enhetligt poängsystem för G-tävlingar</strong></td>
+              <td>Ersätter dagens binära spärrar i punkt 5b och 5c (<em>”en finalplats mer”</em> vs. <em>”ett guld mer”</em>) med en gemensam poängskala, vilket eliminerar nuvarande blockeringseffekter och skevheter mellan 1:or, 2:or och 3:or.</td>
+            </tr>
+            <tr>
+              <td><strong>Poängöverföring vid tillväxt (Kadett/Junior)</strong></td>
+              <td>Inför en modell (inspirerat av Spanien) där växande ungdomar får ta med sig en fast andel (t.ex. 50 %) av sina intjänade cup-poäng vid viktklassbyte uppåt.</td>
+            </tr>
+            <tr>
+              <td><strong>Utslagsmatch (Bäst av 3)</strong></td>
+              <td>Inför en tydlig skiljeregel (inspirerat av Serbien och Danmark) där två utövare som ligger på exakt samma poäng eller inom en snäv marginal inför ett mästerskap avgör platsen på mattan vid ett landslagsläger med förbundsdomare.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Svenska Taekwondounionen (STU) &middot; Landslagsledning Kyorugi &middot; Arbetsutkast (WIP) – Ej beslutsunderlag
+  </footer>
+
+</body>
+</html>

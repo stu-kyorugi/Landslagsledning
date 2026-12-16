@@ -17,6 +17,8 @@
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
     a.card { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.4rem; box-shadow: 0 2px 10px rgba(15,23,42,0.05); transition: transform 0.12s, border-color 0.15s; }
     a.card:hover { transform: translateY(-2px); border-color: var(--blue); }
+    a.card.wip-card { border-color: #f59e0b; background: linear-gradient(180deg, #fffdf5 0%, #ffffff 45%); }
+    .wip-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.16rem 0.55rem; border-radius: 999px; background: #dc2626; color: #fff; margin-bottom: 0.55rem; }
     a.card h3 { margin: 0 0 0.35rem; color: var(--blue-dark); font-size: 1.1rem; }
     a.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
     footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); background: #fff; }
@@ -39,6 +41,11 @@
       <a class="card" href="2027/Senior-host-2027.html">
         <h3>Senior-VM &amp; Höstens mästerskap 2027</h3>
         <p>Standardmodell för Senior-VM (Astana) samt 5+2-modellen och samlat schema inför Junior-EM, Olympic Weights, U21-VM &amp; Kadett-EM.</p>
+      </a>
+      <a class="card wip-card" href="2027/Reglemente-artikel-7-2027.html">
+        <span class="wip-pill">Utkast / WIP – Ej beslutsunderlag</span>
+        <h3>Revidering av Tävlingsreglemente (Artikel 7)</h3>
+        <p>Tidigt arbetsutkast med förslag till ny Punkt 7 (lediga platser, giltig frånvaro som 3:a) inför 2027 samt utblick mot 2028. Ej redo för beslut ännu.</p>
       </a>
     </div>
   </main>

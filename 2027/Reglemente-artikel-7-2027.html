@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
   <title>Utkast (WIP): Revidering av Tävlingsreglemente Artikel 7 (2027) | STU Kyorugi</title>
-  <meta name="description" content="Arbetsutkast (WIP) – ej redo som beslutsunderlag ännu. Förslag till riktad revidering av STU:s Tävlingsreglemente Kyorugi (Artikel 7 – Landslag) inför 2027 samt utblick mot 2028.">
+  <meta name="description" content="Arbetsutkast (WIP) – ej redo som beslutsunderlag ännu. Gemensamma grunder samt två alternativa spår (Spår 1: lediga platser, Spår 2: öppen utmanarstatus) inför 2027 och utblick mot 2028.">
   <style>
     :root {
       --blue: #0b3d91;
@@ -26,6 +26,8 @@
       --green-bg: #f0fdf4;
       --red: #991b1b;
       --red-bg: #fef2f2;
+      --purple: #5b21b6;
+      --purple-bg: #f5f3ff;
       --radius: 12px;
       --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
     }
@@ -147,7 +149,7 @@
       margin: 0;
       color: rgba(255, 255, 255, 0.88);
       font-size: 1rem;
-      max-width: 760px;
+      max-width: 780px;
     }
 
     .meta-strip {
@@ -238,13 +240,18 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 1.75rem;
+      min-width: 1.75rem;
       height: 1.75rem;
+      padding: 0 0.45rem;
       border-radius: 8px;
       background: var(--blue);
       color: #fff;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       flex-shrink: 0;
+    }
+
+    h2 .num.alt {
+      background: var(--purple);
     }
 
     h3 {
@@ -263,6 +270,14 @@
       border-radius: var(--radius);
       padding: 1.35rem 1.5rem;
       box-shadow: var(--shadow);
+    }
+
+    .card.alt-track {
+      border-top: 4px solid var(--purple);
+    }
+
+    .card.main-track {
+      border-top: 4px solid var(--blue);
     }
 
     .rule-block {
@@ -291,6 +306,51 @@
     .info-box.safeguarding {
       background: var(--gold-soft);
       border-left-color: var(--gold);
+    }
+
+    .info-box.motivation {
+      background: var(--purple-bg);
+      border-left-color: var(--purple);
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .pros-cons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.15rem;
+    }
+
+    @media (max-width: 720px) {
+      .pros-cons { grid-template-columns: 1fr; }
+    }
+
+    .pros, .cons {
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+    }
+
+    .pros {
+      background: var(--green-bg);
+      color: #14532d;
+      border: 1px solid #bbf7d0;
+    }
+
+    .cons {
+      background: var(--red-bg);
+      color: #7f1d1d;
+      border: 1px solid #fecaca;
+    }
+
+    .pros ul, .cons ul {
+      margin: 0.35rem 0 0;
+      padding-left: 1.15rem;
+    }
+
+    .pros li, .cons li {
+      margin-bottom: 0.35rem;
     }
 
     blockquote.proposal-quote {
@@ -323,6 +383,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       box-shadow: var(--shadow);
+      margin-top: 1rem;
     }
 
     table {
@@ -357,9 +418,9 @@
       font-weight: 700;
       padding: 0.12rem 0.5rem;
       border-radius: 999px;
-      background: var(--amber-bg);
-      color: var(--amber);
-      border: 1px solid var(--amber-border);
+      background: var(--purple-bg);
+      color: var(--purple);
+      border: 1px solid #ddd6fe;
       vertical-align: middle;
       margin-left: 0.35rem;
     }
@@ -400,23 +461,23 @@
         <span class="badge wip">Utkast till förslag / WIP – Ej beslutsunderlag</span>
         <span class="badge gold">STU Landslagsledning – Kyorugi</span>
       </div>
-      <h1>Riktad revidering av Tävlingsreglemente Kyorugi (Artikel 7 – Landslag)</h1>
-      <p class="subtitle">Arbetsutkast för Steg 1 av 2: objektiva kompletterande uttagningsvägar till lediga mästerskapsplatser samt registrerad giltig frånvaro inför säsongen 2027, och utblick mot Steg 2 inför 2028.</p>
+      <h1>Revidering av Tävlingsreglemente (Artikel 7) – Två alternativa spår</h1>
+      <p class="subtitle">Diskussions- och idéunderlag inför 2027 med gemensamma grundregler samt två alternativa spår att ventilera: <strong>Spår 1</strong> (enbart lediga platser) och <strong>Spår 2</strong> (öppen utmanarstatus med guldregel och viktklasslåsning), samt utblick mot 2028.</p>
       <div class="meta-strip">
         <span><strong>Status:</strong> Arbetsutkast (WIP – ej färdigt beslutsunderlag)</span>
-        <span><strong>Målgrupp:</strong> Internt arbetsmaterial (LL Kyorugi)</span>
-        <span><strong>Senast uppdaterad:</strong> 2026-12-16</span>
+        <span><strong>Målgrupp:</strong> Internt diskussionsunderlag (LL Kyorugi)</span>
+        <span><strong>Senast uppdaterad:</strong> 2026-12-18</span>
       </div>
     </div>
   </header>
 
   <nav class="toc" aria-label="Innehåll">
     <div class="container">
-      <a href="#bakgrund">1. Bakgrund &amp; Strategi</a>
-      <a href="#justeringar">2. Minimala justeringar</a>
-      <a href="#punkt-7">3. Ny Punkt 7 (7.1–7.7)</a>
-      <a href="#kompletterande">4. Kompletterande 2027</a>
-      <a href="#steg-2">5. Utblick Steg 2 (2028)</a>
+      <a href="#gemensamt">Del A. Gemensamma grunder</a>
+      <a href="#spar-1">Del B. Spår 1 (Lediga platser)</a>
+      <a href="#spar-2">Del C. Spår 2 (Öppen utmanare)</a>
+      <a href="#jamforelse">Del D. Jämförelse</a>
+      <a href="#steg-2">Del E. Utblick 2028</a>
     </div>
   </nav>
 
@@ -424,142 +485,236 @@
 
     <div class="wip-banner" role="note" aria-label="Statusmeddelande">
       <strong class="wip-title">⚠️ Utkast till förslag (Work in Progress / WIP) – Ej redo för beslutsunderlag ännu</strong>
-      Detta dokument är ett pågående arbetsutkast med insamlade idéer och förslag kring revidering av <strong>Artikel 7 (Landslag)</strong>. Innehållet är under bearbetning och <strong>utgör inte ett färdigt beslutsunderlag</strong> för styrelsen eller gällande regelverk ännu.
+      Detta dokument är ett pågående idé- och diskussionsunderlag för att ventilera möjliga justeringar av <strong>Artikel 7 (Landslag)</strong> inför 2027. Innehållet är under bearbetning och <strong>utgör inte ett färdigt beslutsunderlag</strong> eller gällande regelverk ännu.
     </div>
 
-    <section id="bakgrund">
-      <h2><span class="num">1</span> Bakgrund, syfte och tvåstegsstrategi</h2>
+    <section id="gemensamt">
+      <h2><span class="num">A</span> Gemensamma grunder (gäller oavsett spår)</h2>
       <div class="card">
-        <p style="margin-top:0;">Nuvarande <strong>Artikel 7</strong> vilar på två starka principer: att den svenska rankinglistan (Svenska Cupen och SM) utgör den ekonomiskt tillgängliga stommen i svensk taekwondo för lokala talanger, samt att landslaget alltid ska sträva efter att åka med fulla lag till internationella mästerskap.</p>
-        <p>I praktiken skapar dock dagens text inlåsningar som hindrar LL från att skicka kvalificerade atleter även när det finns <strong>lediga mästerskapsplatser</strong>:</p>
-        <ul class="clean">
-          <li>Utövare som missat föregående års cuper (t.ex. på grund av skada) men presterar starkt internationellt under vårsäsongen stängs ute helt.</li>
-          <li>Växande kadetter och juniorer hamnar i kläm när de tvingas byta viktklass under pågående säsong.</li>
-          <li>Regerande Senior 1:or saknar formellt stöd att byta till en ledig, angränsande viktklass – vilket i praktiken kan tvinga en utövare att ligga kvar i en mindre gynnsam viktklass och därmed ge ett svagare svenskt uttag, samtidigt som en annan klass står tom.</li>
-          <li>Inför sena mästerskap på hösten (t.ex. U21-EM) bygger uttagningen på en rankinglista som hunnit bli nästan ett år gammal.</li>
-        </ul>
+        <p style="margin-top:0;">Nuvarande <strong>Artikel 7</strong> vilar på starka principer, men skapar i praktiken inlåsningar kring lediga platser, skadade utövare, växande ungdomar och otydliga dispens- och 3:a-regler. Oavsett vilket spår man väljer inför 2027 bygger båda på samma gemensamma ramverk:</p>
+        <ol class="clean">
+          <li><strong>Svenska Cupen &amp; SM förblir ryggraden:</strong> De nationella cuperna och SM ska fortsätta vara grundstenen i uttagningen för att ge lokala talanger en ekonomiskt tillgänglig väg in i landslaget.</li>
+          <li><strong>100 % objektivitet – inga subjektiva bedömningar:</strong> Alla uttagningar och utmaningar sker utifrån mätbara, verifierbara resultat (officiella matchstegar via SimplyCompete/arrangör).</li>
+          <li><strong>Registrerad giltig frånvaro vid Svenska Cupen / SM:</strong> En utövare som inte kunnat delta på en eller flera nationella cuper/SM kan få frånvaron formellt registrerad hos LL (ger <strong>inga rankingpoäng</strong>):
+            <ul>
+              <li><strong>Skada eller sjukdom:</strong> Ska kunna styrkas med läkarintyg.</li>
+              <li><strong>Närliggande internationellt mästerskap:</strong> Om utövaren deltar på eller är uttagen till ett internationellt mästerskap i nära anslutning till en cup/SM (t.ex. cirka två veckor efter aktuell cup) och avstår för att inte riskera skada eller störa uppladdningen (anmäls till LL i förväg).</li>
+            </ul>
+          </li>
+          <li><strong>Kvalitetskrav på medaljer &amp; inga frimedaljer:</strong> Walkover/bye räknas aldrig som vunnen match. Minst <strong>en (1) vunnen match</strong> krävs för att en medalj ska räknas i ordinarie kval, och i skärpta kriterier/guldutmaning krävs <strong>minst två (2) vunna matcher</strong> i den aktuella tävlingen.</li>
+          <li><strong>Internationellt deltagandekrav:</strong> Deltagande på minst det antal utsedda G-klasstävlingar som STU fastställt inför mästerskapet (normalt 3 tävlingar, eller reducerat antal vid tidiga mästerskap).</li>
+          <li><strong>Formella villkor:</strong> Aktiv skriftlig intresseanmälan med verifierade matchstegar före deadline, giltig WT Global Athlete Licence (GAL), uppförandekod samt coaching uteslutande av LL-utsedda coacher.</li>
+        </ol>
 
-        <div class="info-box">
-          <strong>Tvåstegsprocess (eftersom aktiva redan tävlar efter dagens regler inför 2027):</strong>
-          <ul class="clean">
-            <li><strong>Steg 1 (Inför 2027):</strong> Grundreglerna i Artikel 7 lämnas intakta. Endast minimala förtydliganden görs i befintlig text, kombinerat med en <strong>ny separat paragraf (Punkt 7)</strong> i slutet som <em>uteslutande</em> gäller lediga mästerskapsplatser och registrerad giltig frånvaro – till 100 % baserad på objektiva, mätbara kriterier.</li>
-            <li><strong>Steg 2 (Inför 2028 års cuper):</strong> En större strukturell översyn genomförs i god tid innan nästa kvalcykel startar (se avsnitt 5).</li>
-          </ul>
+        <div class="info-box safeguarding">
+          <strong>Safeguarding / Trygg Idrott &amp; Cutoff:</strong> Utifrån <em>STU:s Trygg/Safe Taekwondo</em>, <em>WT Safeguarding Policy</em> och <em>RF:s riktlinjer</em> krävs internationell tävlingserfarenhet (minst <strong>2 genomförda kvaltävlingar</strong>) för kadetter (12–14 år) före VM – även för svenska ranking-ettor. Cutoff sätts normalt till minst <strong>2 månader</strong> före mästerskap (6 veckor vid tidiga vårmästerskap).
         </div>
       </div>
     </section>
 
-    <section id="justeringar">
-      <h2><span class="num">2</span> Minimala justeringar i befintlig text (Artikel 7)</h2>
-      <div class="card">
-        <p style="margin-top:0;">För att ta bort tvetydigheter och koppla ihop dagens regelverk med den nya paragrafen föreslås två riktade textjusteringar:</p>
+    <section id="spar-1">
+      <h2><span class="num">B</span> Spår 1 – Riktat tillägg för lediga platser (Punkt 7)</h2>
+      <div class="card main-track">
+        <p style="margin-top:0;"><strong>Kärnidé:</strong> Grundreglerna för ordinarie 1:or och 2:or lämnas helt intakta. Endast minimala förtydliganden görs i befintlig text, kombinerat med en ny separat paragraf (<strong>Punkt 7</strong>) som uteslutande gäller <strong>lediga mästerskapsplatser</strong> samt registrerad giltig frånvaro.</p>
 
-        <h3>Tillägg i Artikel 7, punkt 5d (Viktklassbyte för kadetter och juniorer)</h3>
-        <blockquote class="proposal-quote">
-          ”Vid byte av viktklass för kadetter och juniorer till en ledig plats gäller ingen begränsning i riktning (uppåt eller nedåt) eller antal viktklasser, förutsatt att övriga villkor i denna artikel eller i Punkt 7 uppfylls.”
-        </blockquote>
-
-        <h3>Justering i Artikel 7, sista stycket (Dispensregeln)</h3>
-        <blockquote class="proposal-quote">
-          ”Utöver de objektiva kompletterande uttagningsvägar som regleras i Punkt 7 nedan finns inga möjligheter att ge dispens till någon spelare så att de får komma direkt in i ett mästerskap (eller företa viktklassändring inför ett mästerskap annat än vad som anges ovan).”
-        </blockquote>
-      </div>
-    </section>
-
-    <section id="punkt-7">
-      <h2><span class="num">3</span> Ny separat paragraf: Punkt 7 i Artikel 7</h2>
-      <div class="card">
-        <p style="margin-top:0;"><strong>7. Kompletterande uttagningsvägar (Lediga mästerskapsplatser &amp; registrerad frånvaro)</strong><br>
-        I syfte att uppfylla förbundets målsättning om att åka med fulla landslag till alla mästerskap, samt ge aktiva med dokumenterad säsongsform möjlighet att representera Sverige, kan landslagsledningen (LL) tillämpa nedanstående kompletterande uttagningsvägar. Samtliga kriterier i denna paragraf är strikt resultatbaserade och utan personlig värdering.</p>
+        <div class="rule-block">
+          <h3>Minimala justeringar i befintlig text (Artikel 7)</h3>
+          <p style="margin:0.25rem 0 0.35rem;"><strong>Tillägg i punkt 5d (Viktklassbyte för kadetter och juniorer):</strong></p>
+          <blockquote class="proposal-quote">
+            ”Vid byte av viktklass för kadetter och juniorer till en ledig plats gäller ingen begränsning i riktning (uppåt eller nedåt) eller antal viktklasser, förutsatt att övriga villkor i denna artikel eller i Punkt 7 uppfylls.”
+          </blockquote>
+          <p style="margin:0.25rem 0 0.35rem;"><strong>Justering i sista stycket (Dispensregeln):</strong></p>
+          <blockquote class="proposal-quote">
+            ”Utöver de objektiva kompletterande uttagningsvägar som regleras i Punkt 7 nedan finns inga möjligheter att ge dispens till någon spelare så att de får komma direkt in i ett mästerskap (eller företa viktklassändring inför ett mästerskap annat än vad som anges ovan).”
+          </blockquote>
+        </div>
 
         <div class="rule-block">
           <h3>7.1 Grundprincip och skydd för ordinarie uttagna</h3>
           <ul class="clean">
-            <li>Uttagning enligt Punkt 7 får <strong>endast</strong> ske i viktklasser där det finns en ledig mästerskapsplats efter att ordinarie uttagning enligt punkterna 1–5 har slutförts (inklusive klasser där WT/ETU:s regler tillåter dubbel representation).</li>
-            <li>En utövare som kvalificerar sig via Punkt 7 kan <strong>aldrig</strong> konkurrera ut eller ersätta en utövare som kvalificerat sig via den ordinarie nationella rankinglistan.</li>
+            <li>Uttagning enligt Punkt 7 får <strong>endast</strong> ske i viktklasser där det finns en ledig mästerskapsplats efter att ordinarie uttagning enligt punkterna 1–5 har slutförts (inklusive vid dubbel representation).</li>
+            <li>En utövare som kvalificerar sig via Punkt 7 kan <strong>aldrig</strong> konkurrera ut eller ersätta en ordinarie kvalificerad 1:a eller 2:a.</li>
           </ul>
         </div>
 
         <div class="rule-block">
           <h3>7.2 Kvalificering via internationella prestationer (Säsongsform)</h3>
-          <p style="margin:0.25rem 0 0.5rem;">En utövare som inte är rankad 1:a eller 2:a från föregående års svenska rankinglista kan tas ut till en ledig mästerskapsplats om utövaren under innevarande kvalperiod uppfyller <strong>båda</strong> följande krav i aktuell ålders- och viktklass:</p>
-          <ol class="clean">
-            <li><strong>Deltagandekrav:</strong> Deltagit på minst det antal officiella G-klasstävlingar som STU utsett inför det aktuella mästerskapet (normalt 3 tävlingar, eller reducerat antal vid tidiga mästerskap).</li>
-            <li><strong>Prestationskrav (minst ett av följande objektiva resultat på utsedda G1/G2-tävlingar):</strong>
-              <ul>
-                <li>Tagit medalj på en G1- eller G2-tävling med <strong>minst två (2) vunna matcher</strong> i den aktuella tävlingen, <strong>eller</strong></li>
-                <li>Vunnit <strong>minst en (1) match mot en topp 4-seedad motståndare</strong> på en G1- eller G2-tävling, <strong>eller</strong></li>
-                <li>Samlat ihop <strong>minst tre (3) vunna matcher</strong> totalt fördelat över årets utsedda G-klasstävlingar (walkover/bye räknas ej).</li>
-              </ul>
-            </li>
-          </ol>
+          <p style="margin:0.25rem 0 0.5rem;">En utövare utanför topp 2 kan tas ut till en ledig mästerskapsplats om utövaren uppfyller deltagandekravet samt <strong>minst ett</strong> av följande objektiva resultat på utsedda G1/G2-tävlingar:</p>
+          <ul class="clean">
+            <li>Medalj på G1- eller G2-tävling med <strong>minst två (2) vunna matcher</strong> i den aktuella tävlingen, <strong>eller</strong></li>
+            <li>Vinst mot en <strong>topp 4-seedad</strong> motståndare på G1- eller G2-tävling, <strong>eller</strong></li>
+            <li><strong>Minst tre (3) vunna matcher</strong> totalt fördelat över årets utsedda G-tävlingar (walkover/bye räknas ej).</li>
+          </ul>
         </div>
 
         <div class="rule-block">
           <h3>7.3 Aktuell säsongsranking vid sena mästerskap (t.ex. U21-EM)</h3>
-          <p style="margin:0;">För mästerskap som avgörs under hösten (efter att innevarande års Svenska Cupen 1 och/eller 2 har genomförts) kan lediga platser i andra hand erbjudas utifrån <strong>innevarande års aktuella svenska rankinglista</strong>, förutsatt att utövaren uppfyller gällande ålders- och deltagandekrav (punkt 7.2.1).</p>
+          <p style="margin:0;">För höstmästerskap kan lediga platser i andra hand erbjudas utifrån <strong>innevarande års aktuella svenska rankinglista</strong> (Svenska Cupen 1–2), förutsatt uppfyllt ålders- och deltagandekrav.</p>
         </div>
 
         <div class="rule-block">
           <h3>7.4 Flexibel viktklasshantering till ledig plats</h3>
           <ul class="clean">
-            <li><strong>Kadetter och juniorer (tillväxt):</strong> Resultat och vunna matcher enligt punkt 7.2 får tillgodoräknas även om utövaren vuxit och bytt viktklass under innevarande år, förutsatt att utövaren har tävlat minst en (1) gång internationellt i den nya viktklassen inför mästerskapet.</li>
-            <li><strong>Regerande Senior 1:a:</strong> En utövare som är rankad Senior 1:a från föregående års svenska rankinglista och som uppfyllt deltagandekravet (minst 3 utsedda G-tävlingar) får erbjudas en ledig mästerskapsplats i närmast angränsande viktklass (ett steg upp eller ett steg ner), i syfte att möjliggöra utövarens sportsligt starkaste viktklass utan att konkurrera ut någon ordinarie uttagen.</li>
+            <li><strong>Kadetter och juniorer (tillväxt):</strong> Resultat enligt 7.2 får tillgodoräknas även vid viktklassbyte under innevarande år, förutsatt minst en (1) internationell tävling i den nya viktklassen.</li>
+            <li><strong>Regerande Senior 1:a:</strong> En Senior 1:a med uppfyllt deltagandekrav får erbjudas en ledig mästerskapsplats i närmast angränsande viktklass (ett steg upp eller ner).</li>
           </ul>
         </div>
 
         <div class="rule-block">
-          <h3>7.5 Registrerad giltig frånvaro vid Svenska Cupen / SM (inträde i gruppen som 3:a) <span class="tag-inline">Nytt tillägg</span></h3>
-          <p style="margin:0.25rem 0 0.5rem;">En utövare som av giltig anledning inte har kunnat delta på en eller flera av årets Svenska Cuper eller SM kan få frånvaron formellt registrerad hos landslagsledningen (LL). Syftet är att skapa en tydlig och objektiv grund för dispens in i landslagsgruppen utan godtyckliga bedömningar.</p>
+          <h3>7.5 Registrerad giltig frånvaro vid Svenska Cupen / SM (inträde som 3:a)</h3>
+          <p style="margin:0;">Registrerad giltig frånvaro enligt Del A (skada/sjukdom med läkarintyg eller närliggande mästerskap) ger <strong>inga rankingpoäng</strong>, men utgör en objektiv grund för att utövaren ska kunna tas in i landslagsgruppen som <strong>rankad 3:a</strong>.</p>
+        </div>
+
+        <div class="rule-block">
+          <h3>7.6–7.7 Rangordning, ansökan och finansiering</h3>
           <ul class="clean">
-            <li><strong>Giltiga anledningar:</strong>
-              <ul>
-                <li><strong>Skada eller sjukdom:</strong> Ska kunna styrkas med läkarintyg.</li>
-                <li><strong>Deltagande på närliggande mästerskap:</strong> Om utövaren deltar på eller är uttagen till ett internationellt mästerskap (exempelvis Junior-EM, Kadett-EM/VM, U21-EM eller Senior-EM/VM) som infaller i nära anslutning till en Svenska Cupen eller SM (t.ex. cirka två veckor efter aktuell cup) och avstår för att inte riskera skada eller störa uppladdningen.</li>
-              </ul>
-            </li>
-            <li><strong>Anmälan och registrering:</strong> Frånvaro på grund av närliggande mästerskap anmäls till LL före aktuell cup/SM. Frånvaro på grund av skada eller sjukdom anmäls i anslutning till tävlingen och styrks med läkarintyg.</li>
-            <li><strong>Verkan:</strong> Registrerad giltig frånvaro ger <strong>inga rankingpoäng</strong> på den svenska rankinglistan, men utgör en objektiv grund för att utövaren ska kunna tas in i landslagsgruppen som <strong>rankad 3:a</strong> (med möjlighet att konkurrera om mästerskapsplats enligt gällande regler för 3:or samt kompletterande uttagningsvägar i Punkt 7).</li>
+            <li><strong>Rangordning om flera söker samma lediga plats:</strong> (1) Flest medaljer (≥ 2 vunna matcher) på G2, därefter G1 → (2) Flest totalt vunna matcher på utsedda G-tävlingar → (3) Högst placering på innevarande års svenska rankinglista.</li>
+            <li><strong>Finansiering:</strong> Deltagande via Punkt 7 sker till <strong>100 % egenfinansiering</strong>, om inte STU:s styrelse beslutar annat.</li>
           </ul>
         </div>
 
-        <div class="rule-block">
-          <h3>7.6 Objektiv rangordning vid konkurrens om samma lediga plats</h3>
-          <p style="margin:0.25rem 0 0.5rem;">Om fler utövare uppfyller kraven i Punkt 7 än det finns lediga platser i en viktklass, avgörs uttagningen strikt i följande ordning:</p>
-          <ol class="clean">
-            <li>Högst antal medaljer (med minst 2 vunna matcher) på utsedda G2-tävlingar, därefter G1-tävlingar, under innevarande år.</li>
-            <li>Högst antal totalt vunna matcher på utsedda G-klasstävlingar under innevarande år (walkover/bye räknas ej).</li>
-            <li>Högst placering på innevarande års svenska rankinglista (om cuper har genomförts).</li>
-          </ol>
-        </div>
-
-        <div class="rule-block">
-          <h3>7.7 Ansökan, finansiering och villkor</h3>
-          <ul class="clean">
-            <li><strong>Aktiv ansökan:</strong> Utövare/hemmatränare som önskar prövas enligt Punkt 7 ansvarar för att skicka in en skriftlig intresseanmälan samt verifierade officiella matchstegar (via SimplyCompete/arrangör) till LL senast på av LL angiven deadline.</li>
-            <li><strong>Finansiering:</strong> Deltagande via Punkt 7 sker till <strong>100 % egenfinansiering</strong>, om inte STU:s styrelse beslutar annat utifrån befintlig budget.</li>
-            <li><strong>Villkor:</strong> Samtliga ordinarie krav i Artikel 7 och WT/ETU:s regelverk rörande åldersgränser, giltig WT Global Athlete Licence (GAL), uppförandekod samt att coaching under mästerskapet uteslutande sker av coacher utsedda av LL gäller fullt ut.</li>
-          </ul>
+        <div class="pros-cons">
+          <div class="pros">
+            <strong>Fördelar att ventilera (+)</strong>
+            <ul>
+              <li>Mycket hög acceptans inför 2027 – ändrar inga spelregler för ordinarie 1:or och 2:or.</li>
+              <li>Fyller tomma viktklasser med objektiva prestationskrav.</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <strong>Begränsningar att ventilera (–)</strong>
+            <ul>
+              <li>Löser inte 5b/5c-buggarna eller "3:a"-hanteringen i tillsatta viktklasser förrän i Steg 2 (2028).</li>
+              <li>Ger ingen öppning i tillsatta klasser för växande ungdomar som vuxit ur sin viktklass.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="kompletterande">
-      <h2><span class="num">4</span> Kompletterande principer inför 2027 (Safeguarding &amp; tävlingskval)</h2>
-      <div class="card">
-        <p style="margin-top:0;">I anslutning till 2027 års mästerskap (bl.a. Kadett-VM i april) föreslås att följande förtydliganden tillämpas konsekvent:</p>
-        <ul class="clean">
-          <li><strong>Inga frimedaljer:</strong> Minst <strong>en (1) vunnen match</strong> krävs för att en medalj ska räknas i kvalsammanhang (lottning direkt till semifinal/final med förlust i första matchen räknas ej).</li>
-          <li><strong>Tydlig cutoff:</strong> Normalt minst <strong>2 månader</strong> före mästerskap (med möjlighet till 6 veckor vid tidiga vårmästerskap som Kadett-VM).</li>
-        </ul>
-        <div class="info-box safeguarding">
-          <strong>Safeguarding / Trygg Idrott (Kadett 12–14 år):</strong> Utifrån <em>STU:s Trygg/Safe Taekwondo</em>, <em>WT Safeguarding Policy</em> och <em>RF:s riktlinjer för barn- och ungdomsidrott</em> krävs internationell tävlingserfarenhet (minst <strong>2 genomförda kvaltävlingar</strong>) även för svenska ranking-ettor innan uttagning till ett VM.
+    <section id="spar-2">
+      <h2><span class="num alt">C</span> Spår 2 – Öppen utmanarstatus <span class="tag-inline">Alternativt spår att ventilera</span></h2>
+      <div class="card alt-track">
+        <p style="margin-top:0;"><strong>Kärnidé:</strong> Håll konkurrensen levande i <strong>alla</strong> viktklasser och gör det gamla "dispens-3:a"-begreppet överflödigt. Alla behöriga utövare utanför topp 2 som uppfyller det nationella grundkravet får automatiskt <strong>öppen utmanarstatus</strong> med samma höga guldtröskel som dagens 3:a – men med täppta regelbuggar och strikt viktklasslåsning.</p>
+
+        <div class="info-box motivation">
+          <strong>Syfte &amp; sportslig nytta – Förebygger förlorade säsonger och höjer nivån på svensk taekwondo:</strong><br>
+          Spår 2 ger framför allt växande <strong>kadetter och juniorer</strong> ytterligare en tydlig och hälsosam väg framåt, så att inte hela säsongen 2027 känns förlorad om man vuxit ur sin viktklass från höstens cuper (och minskar samtidigt pressen på osund viktnedgång).<br><br>
+          Generellt skapar modellen också en extra morot för fler svenska utövare – även utanför topp 2 – att åka utomlands och prestera på hög internationell nivå. Fler aktiva med internationell matchvana och skarpa prestationer höjer kvaliteten på svensk taekwondo både på kort och lång sikt.
         </div>
+
+        <div class="rule-block">
+          <h3>1. Nationellt grundkrav (Svenska Cupen / SM eller giltig frånvaro)</h3>
+          <p style="margin:0.25rem 0 0.4rem;">För att ha öppen utmanarstatus krävs att utövaren under föregående kvalår:</p>
+          <ul class="clean">
+            <li>har deltagit på <strong>minst [1 eller 2]</strong> av Svenska Cupen 1–3 / SM <em>(gäller oavsett tidigare ålders- eller viktklass, t.ex. vid åldersuppflyttning eller tillväxt)</em>, <strong>eller</strong></li>
+            <li>har <strong>registrerad giltig frånvaro</strong> hos LL enligt Del A (skada/sjukdom med läkarintyg eller närliggande internationellt mästerskap).</li>
+          </ul>
+        </div>
+
+        <div class="rule-block">
+          <h3>2. Internationellt deltagandekrav</h3>
+          <p style="margin:0;">Utövaren måste ha deltagit på minst det antal utsedda G-klasstävlingar som STU fastställt inför det aktuella mästerskapet (normalt 3 tävlingar, eller reducerat antal vid tidiga mästerskap) i den aktuella ålders- och viktklassen.</p>
+        </div>
+
+        <div class="rule-block">
+          <h3>3. Kvalificeringskrav (Guld med inbyggda buggfixar)</h3>
+          <p style="margin:0.25rem 0 0.45rem;">Utövaren måste ha tagit <strong>minst ett (1) kvalificerande guld mer</strong> på de utsedda G-klasstävlingarna än den utövare (1:an eller 2:an) som innehar platsen efter ordinarie skärningsregler:</p>
+          <ul class="clean">
+            <li><strong>Kvalitetskrav (inga gratisguld):</strong> För att ett guld ska räknas som kvalificerande krävs <strong>minst två (2) vunna matcher</strong> i den aktuella tävlingen (walkover/bye räknas ej).</li>
+            <li><strong>Ingen blockering från utslagen 2:a:</strong> En rankad 2:a som inte själv uppfyller kraven för att ta platsen från 1:an kan inte blockera en öppen utmanare.</li>
+            <li><em>(Valbart skydd mot "4 silver vs. 1 guld"):</em> Om platsinnehavaren (1:an eller 2:an) har tagit <strong>minst tre (3) finalplatser (silver)</strong> med minst två vunna matcher per tävling under kvalperioden, krävs <strong>två (2) kvalificerande guld</strong> för att en öppen utmanare ska kunna ta platsen.</li>
+          </ul>
+        </div>
+
+        <div class="rule-block">
+          <h3>4. Strikt viktklasslåsning</h3>
+          <p style="margin:0;">Kvalificering via öppen utmanarstatus gäller <strong>uteslutande</strong> den ålders- och viktklass där guldet/gulden har tagits. En utövare som kvalificerar sig denna väg har <strong>inte rätt att byta viktklass</strong> inför mästerskapet, även om en angränsande viktklass står ledig (t.ex. guld i -46 kg låser utövaren till -46 kg).</p>
+        </div>
+
+        <div class="rule-block">
+          <h3>5. Skiljeregel om flera utmanare uppfyller kraven</h3>
+          <ol class="clean">
+            <li>Flest antal kvalificerande guld på utsedda G-tävlingar.</li>
+            <li>Flest kvalificerande guld på <strong>G2-tävlingar</strong> (därefter G1-tävlingar).</li>
+            <li>Flest totalt vunna matcher i viktklassen på årets utsedda G-tävlingar (walkover/bye räknas ej).</li>
+            <li>Högst placering på innevarande (eller föregående) års svenska rankinglista.</li>
+          </ol>
+        </div>
+
+        <div class="pros-cons">
+          <div class="pros">
+            <strong>Fördelar att ventilera (+)</strong>
+            <ul>
+              <li><strong>Räddar säsongen för växande kadetter/juniorer:</strong> Minskar pressen på osund viktnedgång efter höstens cuper.</li>
+              <li><strong>Morot för internationell satsning:</strong> Stärker svensk taekwondos kvalitet både på kort och lång sikt.</li>
+              <li>Tar bort dispensgodtycket kring 3:or, täpper till 5b/5c-buggarna redan 2027 och stoppar viktklass-shopping.</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <strong>Att tänka på vid ventilering (–)</strong>
+            <ul>
+              <li>1:or och 2:or kan utmanas av ett bredare fält redan under 2027 – behöver kommuniceras tydligt att själva guldtröskeln redan finns i dagens Artikel 7.</li>
+              <li>Kräver beslut om nationell miniminivå (1 eller 2 cuper/SM) och om det valbara 3-silverskyddet ska vara med.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <strong>Kombinationsmöjlighet:</strong> Spår 2 kan även <strong>kombineras med Spår 1</strong>. Då gäller <em>Spår 2 (guld + låst viktklass)</em> i <strong>tillsatta</strong> viktklasser, och <em>Spår 1 (säsongsform enligt 7.2)</em> i <strong>lediga</strong> viktklasser.
+        </div>
+      </div>
+    </section>
+
+    <section id="jamforelse">
+      <h2><span class="num">D</span> Jämförelse: Spår 1 vs. Spår 2</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 24%;">Fråga</th>
+              <th style="width: 38%;">Spår 1 (Enbart lediga platser)</th>
+              <th style="width: 38%;">Spår 2 (Öppen utmanarstatus)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Kan en 1:a eller 2:a petas?</strong></td>
+              <td>Nej, aldrig</td>
+              <td>Ja – om utmanaren tar minst 1 kvalificerande guld mer (≥ 2 vinster)</td>
+            </tr>
+            <tr>
+              <td><strong>Behövs "dispens som 3:a"?</strong></td>
+              <td>Ja (objektiv grund via registrerad giltig frånvaro)</td>
+              <td>Nej – alla med nationellt deltagande / giltig frånvaro är automatiskt utmanare</td>
+            </tr>
+            <tr>
+              <td><strong>Viktklassbyte vid mästerskap</strong></td>
+              <td>Tillåtet till ledig plats (kadett/junior &amp; Senior 1:a)</td>
+              <td><strong>Förbjudet</strong> för utmanare – strikt låst till viktklassen där guldet togs</td>
+            </tr>
+            <tr>
+              <td><strong>Växande kadetter &amp; juniorer</strong></td>
+              <td>Hjälps i lediga klasser</td>
+              <td>Räddar hela säsongen 2027 även i tillsatta klasser &amp; minskar vikthets</td>
+            </tr>
+            <tr>
+              <td><strong>Löser 5b/5c-buggarna 2027?</strong></td>
+              <td>Nej (skjuts till Steg 2 / 2028)</td>
+              <td>Ja (gratisguld, 2:a-blockering, skiljeregel &amp; ev. silverskydd löses direkt)</td>
+            </tr>
+            <tr>
+              <td><strong>Känslighet inför 2027</strong></td>
+              <td>Låg – rör inga ordinarie platser</td>
+              <td>Medel – kräver tydlig kommunikation om att guldregeln redan finns idag</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section id="steg-2">
-      <h2><span class="num">5</span> Utblick: Steg 2 (Parkerat inför 2028 års cuper)</h2>
+      <h2><span class="num">E</span> Utblick: Steg 2 (Parkerat inför 2028 års cuper)</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -571,7 +726,7 @@
           <tbody>
             <tr>
               <td><strong>Enhetligt poängsystem för G-tävlingar</strong></td>
-              <td>Ersätter dagens binära spärrar i punkt 5b och 5c (<em>”en finalplats mer”</em> vs. <em>”ett guld mer”</em>) med en gemensam poängskala, vilket eliminerar nuvarande blockeringseffekter och skevheter mellan 1:or, 2:or och 3:or.</td>
+              <td>Ersätter dagens binära spärrar i punkt 5b och 5c (<em>”en finalplats mer”</em> vs. <em>”ett guld mer”</em>) med en gemensam poängskala, vilket eliminerar blockeringseffekter och skevheter mellan 1:or, 2:or och utmanare.</td>
             </tr>
             <tr>
               <td><strong>Poängöverföring vid tillväxt (Kadett/Junior)</strong></td>

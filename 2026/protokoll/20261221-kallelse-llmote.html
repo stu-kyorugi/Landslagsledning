@@ -166,6 +166,8 @@
       color: var(--blue);
       font-weight: 500;
       text-decoration: none;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     a:hover {
@@ -184,7 +186,34 @@
     @media (max-width: 600px) {
       header h1 { font-size: 1.5rem; }
       .card { padding: 1.2rem 1.15rem; }
-      table.meta th { width: 105px; }
+      table.meta,
+      table.meta tbody,
+      table.meta tr,
+      table.meta th,
+      table.meta td {
+        display: block;
+        width: 100%;
+      }
+      table.meta tr {
+        padding: 0.55rem 0;
+        border-bottom: 1px solid var(--border);
+      }
+      table.meta tr:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+      table.meta th,
+      table.meta td {
+        padding: 0.1rem 0;
+        border-bottom: none;
+        white-space: normal;
+      }
+      table.meta th {
+        font-size: 0.84rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
     }
   </style>
 </head>
@@ -219,7 +248,7 @@
         </tr>
         <tr>
           <th>Samlade underlag</th>
-          <td><a href="https://stu-kyorugi.github.io/Landslagsledning/">https://stu-kyorugi.github.io/Landslagsledning/</a></td>
+          <td><a href="https://stu-kyorugi.github.io/Landslagsledning/">Öppna samlade beslutsunderlag (2027)</a></td>
         </tr>
       </table>
     </section>
@@ -307,7 +336,7 @@
     <section class="card">
       <h2>Förberedelser inför mötet</h2>
       <p>
-        Gå gärna igenom de presenterade underlagen på <a href="https://stu-kyorugi.github.io/Landslagsledning/">https://stu-kyorugi.github.io/Landslagsledning/</a> inför mötet. Har du egna konkreta förslag eller synpunkter, skicka dem gärna till Stefan innan mötet så att de kan läggas in i underlaget.
+        Gå gärna igenom de presenterade underlagen på <a href="https://stu-kyorugi.github.io/Landslagsledning/">samlingssidan för beslutsunderlag</a> inför mötet. Har du egna konkreta förslag eller synpunkter, skicka dem gärna till Stefan innan mötet så att de kan läggas in i underlaget.
       </p>
     </section>
   </main>
